@@ -1,0 +1,22 @@
+form{
+    flex: 1;
+    padding: 10px;
+}
+form div {
+    margin-bottom: 10px;
+}
+form input {
+    display: block;
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 3px;
+    height: 40px;
+    padding: 10px;
+}
+form input[type="submit"] {
+    cursor: pointer;
+    color: white;
+    background-color: brown;
+    border: none;
+}
+
